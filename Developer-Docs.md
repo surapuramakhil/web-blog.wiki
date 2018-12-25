@@ -13,7 +13,12 @@ to setup git local   -  [git local setup Tutorial](https://git-scm.com/book/en/v
 
 ***
 
-If you are woking in your forked repo, before submitting pull request (PR) make sure your master is upto date with current master.
+If you are working in your forked repo, before submitting a pull request (PR) make sure your master is up to date with current master.
 
-### Things to be set to make devlopment easy 
-* 
+### Things to be set to make development easy 
+* when you guys create a new branch do remember to set upstream of the branch to itself.
+To create new branch
+> git branch <branchName>
+to set upstream
+> git push --set-upstream origin <branchName>
+
