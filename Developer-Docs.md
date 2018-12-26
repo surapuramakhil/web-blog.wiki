@@ -29,3 +29,5 @@ To create a new branch
 
 we use push if your branch doesn't exist in remote repo and branch if your branch exists.
 
+Do read setup docs page in wiki
+
